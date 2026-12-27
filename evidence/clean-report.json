@@ -1,0 +1,20 @@
+{
+  "chain_valid": true,
+  "complete_initial_to_terminal_chain": true,
+  "context_consistent": true,
+  "declared_total": 3,
+  "declared_total_source": "manifest",
+  "findings": [],
+  "findings_by_code": {},
+  "findings_total": 0,
+  "findings_truncated": false,
+  "item_records": 3,
+  "page_records": 3,
+  "reported_page_count_declarations": 3,
+  "reported_total_declarations": 3,
+  "review_reasons": [],
+  "scope": "supplied normalized cursor evidence only",
+  "status": "PASS",
+  "total_declarations_consistent": true,
+  "unique_item_ids": 3
+}

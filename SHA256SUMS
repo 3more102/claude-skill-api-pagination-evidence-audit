@@ -1,0 +1,10 @@
+c6a15977e38cf3416e7eb07863919a2de6e3f64885b4c40a5fcd309e3477270f  ./.claude/skills/api-pagination-evidence-audit/SKILL.md
+baa7651b01b2246ac8b0b7789f24b504434dd8a6d3e9edcc653708601612fc1b  ./.claude/skills/api-pagination-evidence-audit/references/manifest.md
+1c7eb92a07b34d08f1e5ea4cd21170d4b4e15c8b1f21fb075882370a411759e2  ./.claude/skills/api-pagination-evidence-audit/scripts/audit.py
+bfe8c9ab1639fd19c70df64e26e6a708e9d5ae2cf809c2c4031fad53b75a4f5b  ./README.md
+a736a5385cc4a2ce83a6a796a4d84d509775d4421a1fc5219ac6cc1dca4dd7ce  ./evidence/clean-report.json
+c6048b61ff72142dcd52dcb5b6fd1abb38f7bc6a09a583b66670dbed4cb323f4  ./evidence/conflicts-report.json
+3942087c572e6c2ed8bd847d9b9812bd78553be987afdf1372d90acdfbb35403  ./evidence/native-cli-tests.txt
+d71f8f563a7a1210e7c3f8d8e5f4054d6dcde23dda1b609a7a8c96ad09a229fb  ./examples/clean.json
+c507e517841229549ff020c088e3ac2a10ebbdf0f3ed7f7fde0a9500d939627a  ./examples/conflicts.json
+911e3af9ae82fd7bd6387ae99c5b197c2b15628cb06d5f8861713681a230f5b5  ./tests/test_audit.py

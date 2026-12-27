@@ -1,0 +1,49 @@
+{
+  "schema": "api-pagination-evidence-v1",
+  "capture_context": "synthetic-context",
+  "start_cursor": null,
+  "declared_total": 3,
+  "pages": [
+    {
+      "capture_context": "synthetic-context",
+      "request_cursor": null,
+      "next_cursor": "cursor-a",
+      "reported_count": 2,
+      "reported_total": 3,
+      "item_ids": [
+        "item-a",
+        "item-b"
+      ]
+    },
+    {
+      "capture_context": "synthetic-context",
+      "request_cursor": "cursor-x",
+      "next_cursor": "cursor-a",
+      "reported_count": 2,
+      "reported_total": 4,
+      "item_ids": [
+        "item-b"
+      ]
+    },
+    {
+      "capture_context": "synthetic-context",
+      "request_cursor": "cursor-a",
+      "next_cursor": null,
+      "reported_count": 1,
+      "reported_total": 3,
+      "item_ids": [
+        "item-c"
+      ]
+    },
+    {
+      "capture_context": "other-context",
+      "request_cursor": "cursor-a",
+      "next_cursor": null,
+      "reported_count": 1,
+      "reported_total": 3,
+      "item_ids": [
+        "item-d"
+      ]
+    }
+  ]
+}

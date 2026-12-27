@@ -1,0 +1,52 @@
+test_blank_id_invalid (test_audit.CLI.test_blank_id_invalid) ... ok
+test_boolean_count_invalid (test_audit.CLI.test_boolean_count_invalid) ... ok
+test_case_and_leading_zero_exact (test_audit.CLI.test_case_and_leading_zero_exact) ... ok
+test_chain_break (test_audit.CLI.test_chain_break) ... ok
+test_clean_fixture (test_audit.CLI.test_clean_fixture) ... ok
+test_complete_high_total (test_audit.CLI.test_complete_high_total) ... ok
+test_complete_low_total (test_audit.CLI.test_complete_low_total) ... ok
+test_conflicts_fixture (test_audit.CLI.test_conflicts_fixture) ... ok
+test_context_mismatch_disables_total_gate (test_audit.CLI.test_context_mismatch_disables_total_gate) ... ok
+test_directory (test_audit.CLI.test_directory) ... ok
+test_duplicate_across_pages (test_audit.CLI.test_duplicate_across_pages) ... ok
+test_duplicate_within_page (test_audit.CLI.test_duplicate_within_page) ... ok
+test_empty_advancing_pages (test_audit.CLI.test_empty_advancing_pages) ... ok
+test_empty_cursor_invalid (test_audit.CLI.test_empty_cursor_invalid) ... ok
+test_empty_pages_invalid (test_audit.CLI.test_empty_pages_invalid) ... ok
+test_empty_terminal (test_audit.CLI.test_empty_terminal) ... ok
+test_extra_credentials_field_rejected (test_audit.CLI.test_extra_credentials_field_rejected) ... ok
+test_findings_truncated (test_audit.CLI.test_findings_truncated) ... ok
+test_float_total_invalid (test_audit.CLI.test_float_total_invalid) ... ok
+test_inconsistent_page_total_no_manifest (test_audit.CLI.test_inconsistent_page_total_no_manifest) ... ok
+test_initial_mismatch (test_audit.CLI.test_initial_mismatch) ... ok
+test_invalid_json_duplicate_keys (test_audit.CLI.test_invalid_json_duplicate_keys) ... ok
+test_invalid_utf8 (test_audit.CLI.test_invalid_utf8) ... ok
+test_longer_cycle (test_audit.CLI.test_longer_cycle) ... ok
+test_manifest_page_total_mismatch (test_audit.CLI.test_manifest_page_total_mismatch) ... ok
+test_manifest_total_no_page_metadata (test_audit.CLI.test_manifest_total_no_page_metadata) ... ok
+test_missing_file (test_audit.CLI.test_missing_file) ... ok
+test_missing_terminal (test_audit.CLI.test_missing_terminal) ... ok
+test_missing_terminal_equal_count_still_review (test_audit.CLI.test_missing_terminal_equal_count_still_review) ... ok
+test_negative_total_invalid (test_audit.CLI.test_negative_total_invalid) ... ok
+test_no_total_review (test_audit.CLI.test_no_total_review) ... ok
+test_nonfinite_json (test_audit.CLI.test_nonfinite_json) ... ok
+test_numeric_id_invalid (test_audit.CLI.test_numeric_id_invalid) ... ok
+test_page_count_mismatch (test_audit.CLI.test_page_count_mismatch) ... ok
+test_page_total_fallback (test_audit.CLI.test_page_total_fallback) ... ok
+test_pages_after_terminal (test_audit.CLI.test_pages_after_terminal) ... ok
+test_partial_exceeds_total (test_audit.CLI.test_partial_exceeds_total) ... ok
+test_partial_start_terminal (test_audit.CLI.test_partial_start_terminal) ... ok
+test_repeat_exact_output (test_audit.CLI.test_repeat_exact_output) ... ok
+test_request_reused (test_audit.CLI.test_request_reused) ... ok
+test_second_initial_after_terminal (test_audit.CLI.test_second_initial_after_terminal) ... ok
+test_seeded_split_and_duplicate_oracle (test_audit.CLI.test_seeded_split_and_duplicate_oracle) ... ok
+test_self_loop (test_audit.CLI.test_self_loop) ... ok
+test_single_terminal_with_item (test_audit.CLI.test_single_terminal_with_item) ... ok
+test_symlink (test_audit.CLI.test_symlink) ... ok
+test_too_large (test_audit.CLI.test_too_large) ... ok
+test_whitespace_significant (test_audit.CLI.test_whitespace_significant) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 3.870s
+
+OK
